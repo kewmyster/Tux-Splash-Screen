@@ -1,0 +1,15 @@
+{
+  "KPlugin": {
+    "Id": "com.cosmicvanguard.tuxos",
+    "Name": "TuxOS Splash",
+    "Description": "A black KDE Plasma splash screen with glossy Tux, a soft grey aura and a glowing yellow startup progress bar.",
+    "Version": "0.1.0",
+    "License": "CC-BY-SA-4.0",
+    "Authors": [
+      {
+        "Name": "cosmic_vanguard"
+      }
+    ]
+  },
+  "KPackageStructure": "Plasma/LookAndFeel"
+}
